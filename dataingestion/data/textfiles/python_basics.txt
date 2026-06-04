@@ -1,0 +1,3 @@
+Python is a high-level programming language.
+It is widely used in Machine Learning, Data Science, Web Development, and Automation.
+Python is known for its simple and readable syntax.
