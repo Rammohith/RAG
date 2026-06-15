@@ -9,3 +9,5 @@ chromadb
 sentence-transformers
 pypdf
 python-dotenv
+langchain_huggingface
+sentence-transformers
