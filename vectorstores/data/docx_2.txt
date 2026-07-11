@@ -1,0 +1,2 @@
+Deep Learning is a branch of Machine Learning that uses artificial neural networks with multiple hidden layers.
+It is widely used for image recognition, speech recognition, natural language processing, and autonomous driving.

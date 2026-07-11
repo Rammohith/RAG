@@ -1,0 +1,2 @@
+Natural Language Processing (NLP) enables computers to understand, interpret, and generate human language.
+Popular NLP tasks include sentiment analysis, machine translation, text summarization, and question answering.

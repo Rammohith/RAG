@@ -1,0 +1,3 @@
+A vector database stores vector embeddings and enables efficient similarity search.
+Popular vector databases include Pinecone, Milvus, Weaviate, Chroma, and Qdrant.
+They are commonly used in recommendation systems and Retrieval-Augmented Generation.

@@ -1,0 +1,2 @@
+LangChain is a framework for building applications powered by Large Language Models.
+It provides components such as document loaders, text splitters, retrievers, vector stores, prompt templates, and chains for developing RAG applications.

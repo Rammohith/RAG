@@ -1,0 +1,3 @@
+Embeddings are dense numerical vector representations of text.
+Texts with similar meanings have embeddings that are close to each other in vector space.
+Embeddings are fundamental to semantic search and RAG systems.

@@ -1,0 +1,2 @@
+Computer Vision focuses on enabling computers to interpret and analyze images and videos.
+Applications include object detection, image classification, facial recognition, and medical image analysis.
